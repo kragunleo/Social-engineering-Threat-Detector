@@ -1,0 +1,21 @@
+From: CEO <support@gmail.com>
+To: you@example.com
+Subject: Urgent - Verify your account now
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="===============7330845974216740156=="
+
+--===============7330845974216740156==
+Content-Type: text/plain; charset="utf-8"
+
+Please verify your account within 24 hours or it will be suspended.
+Visit https://tinyurl.com/abc for verification.
+
+--===============7330845974216740156==
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Please verify your account within <b>24 hours</b> or it will be suspended.</p>
+<p>Click <a href="https://tinyurl.com/abc">here</a> to verify.</p>
+</body></html>
+
+--===============7330845974216740156==--
