@@ -1,0 +1,9 @@
+[project]
+name = "se-detector"
+version = "0.1.0"
+description = "Social engineering threat detector (heuristic)"
+requires-python = ">=3.8"
+authors = [{name="Cursor Agent"}]
+
+[project.scripts]
+se-detector = "se_detector.cli:main"
